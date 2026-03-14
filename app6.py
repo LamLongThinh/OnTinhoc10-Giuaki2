@@ -16,7 +16,7 @@ DEFAULT_TIME_LIMIT = 45
 st.markdown(
     """
     <h2 style='text-align: center; font-weight: 800;'>
-        📝 TRẮC NGHIỆM – TIN HỌC 8
+        📝 TRẮC NGHIỆM – TIN HỌC 10
     </h2>
     <h4 style='text-align: center; color: gray; font-weight: 700;'>
         KIẾN THỨC TRỌNG TÂM GIỮA HỌC KÌ 2 NĂM HỌC 2025–2026
